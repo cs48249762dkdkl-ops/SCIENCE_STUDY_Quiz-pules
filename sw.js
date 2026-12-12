@@ -1,4 +1,4 @@
-const CACHE_NAME = 'science-study-core-v4-instruments';
+const CACHE_NAME = 'science-study-core-v5-instruments';
 const APP_SHELL = [
   '/',
   '/index.html',
