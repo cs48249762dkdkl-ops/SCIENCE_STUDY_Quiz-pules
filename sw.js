@@ -1,4 +1,4 @@
-const CACHE_NAME = 'science-study-core-v3-nexus-sync-v2';
+const CACHE_NAME = 'science-study-core-v4-instruments';
 const APP_SHELL = [
   '/',
   '/index.html',
@@ -7,6 +7,7 @@ const APP_SHELL = [
   '/astronomy-search.js',
   '/geology.html',
   '/geology-search.js',
+  '/tools-atlas.html',
   '/biology.html',
   '/chemistry.html',
   '/physics.html',
