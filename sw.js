@@ -1,7 +1,8 @@
-const CACHE_NAME = 'science-study-core-v5-instruments';
+const CACHE_NAME = 'science-study-core-v6-locales';
 const APP_SHELL = [
   '/',
   '/index.html',
+  '/nexus-locale.js',
   '/app.html',
   '/astronomy.html',
   '/astronomy-search.js',
@@ -42,7 +43,7 @@ self.addEventListener('fetch', (event) => {
       const copy = response.clone();
       caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
       return response;
-    }).catch(() => caches.match(request).then((cached) => cached || caches.match('/app.html'))));
+    }).catch(() => caches.match(request).then(async(cached) => cached || await caches.match(url.pathname) || await caches.match('/app.html'))));
     return;
   }
 
